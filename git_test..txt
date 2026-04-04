@@ -5,3 +5,5 @@ hi i'm remote repo
 Scanner sc = new scanner(System.in); 
 
 "맥북프로사고싶다"
+
+"M6 pro칩 언제 나오냐.."
