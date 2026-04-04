@@ -1,3 +1,5 @@
 i am testing for my git
 
 hi i'm remote repo
+
+Scanner sc = new scanner(System.in);
